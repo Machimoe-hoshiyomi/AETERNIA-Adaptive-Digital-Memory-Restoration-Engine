@@ -1,8 +1,18 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
     <application
-        android:label="aeternia"
+        android:label="AETERNIA"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@drawable/aeternia_mark">
+        <provider
+            android:name=".AeterniaShareProvider"
+            android:authorities="${applicationId}.aeternia.share"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/aeternia_shares" />
+        </provider>
         <activity
             android:name=".MainActivity"
             android:exported="true"

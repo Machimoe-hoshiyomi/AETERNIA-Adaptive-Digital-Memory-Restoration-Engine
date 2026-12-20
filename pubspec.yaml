@@ -1,5 +1,5 @@
 name: aeternia
-description: "A new Flutter project."
+description: "AETERNIA · Phục hồi ảnh kỷ niệm ngoại tuyến trên Android."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -38,6 +38,9 @@ dependencies:
   image: ^4.13.1
   opencv_dart: ^2.3.3
   image_picker: ^1.2.4
+  gal: ^2.3.2
+  tflite_flutter: 0.12.1
+  path_provider: ^2.1.5
 
 dev_dependencies:
   flutter_test:
@@ -60,6 +63,28 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  assets:
+    - assets/archive/
+    - assets/welcome/
+    - assets/type/OFL.txt
+    - assets/mark_i/14.jpg
+    - assets/mark_i/dn.tflite
+    - assets/mark_i/deb.tflite
+    - assets/mark_i/sr.tflite
+  fonts:
+    - family: ArchiveRoman
+      fonts:
+        - asset: assets/welcome/type/CormorantGaramond_700Bold.ttf
+          weight: 700
+    - family: ArchiveItalic
+      fonts:
+        - asset: assets/welcome/type/Lora_400Regular_Italic.ttf
+          style: italic
+    - family: Inter
+      fonts:
+        - asset: assets/type/Inter_400Regular.ttf
+        - asset: assets/type/Inter_700Bold.ttf
+          weight: 700
 
   # To add assets to your application, add an assets section, like this:
   # assets:
